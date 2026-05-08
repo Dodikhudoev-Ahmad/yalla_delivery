@@ -601,37 +601,35 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\shahr\\.nuget\\packages\\": {}
+    "/Users/burble/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\WebApi\\WebApi.csproj",
+      "projectUniqueName": "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/WebApi/WebApi.csproj",
       "projectName": "WebApi",
-      "projectPath": "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\WebApi\\WebApi.csproj",
-      "packagesPath": "C:\\Users\\shahr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\WebApi\\obj\\",
+      "projectPath": "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/WebApi/WebApi.csproj",
+      "packagesPath": "/Users/burble/.nuget/packages/",
+      "outputPath": "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/WebApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\shahr\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "/Users/burble/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\Domain\\Domain.csproj"
+            "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/Domain/Domain.csproj": {
+              "projectPath": "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/Domain/Domain.csproj"
             },
-            "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\Infrastructure\\Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\shahr\\OneDrive\\Desktop\\Yalla-Async-WebApi\\Infrastructure\\Infrastructure.csproj"
+            "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/Infrastructure/Infrastructure.csproj": {
+              "projectPath": "/Users/burble/Desktop/Ahmad/C#/DotNet/month2May/Yalla-Async-WebApi/Infrastructure/Infrastructure.csproj"
             }
           }
         }
@@ -646,7 +644,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -680,7 +678,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
